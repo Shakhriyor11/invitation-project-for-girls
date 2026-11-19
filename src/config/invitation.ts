@@ -79,7 +79,7 @@ export interface InvitationConfig {
 }
 
 export const invitation: InvitationConfig = {
-  girlName: 'Matluba',
+  girlName: 'Sevinch',
 
   envelope: {
     teaser: 'Sizga kichik bir xabarim bor...',
